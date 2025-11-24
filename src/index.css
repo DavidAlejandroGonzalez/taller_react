@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* Fondo: Degradado de un azul muy claro a un blanco */
+    background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+    min-height: 100vh;
+}
